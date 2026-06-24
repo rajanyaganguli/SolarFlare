@@ -1,0 +1,35 @@
+# Solar Flare Detection and Forecasting (PS15)
+
+## Current Status
+
+### Milestone 1 — Flare Detection ✅
+- GTI masking
+- Rolling median background
+- Rolling MAD sigma
+- Flare catalog generation
+
+### Milestone 2 — Spectral Processing ✅
+- Reads .pi.gz files
+- 340 channel spectra
+- Soft X-ray integration
+- Hard X-ray integration
+- Hardness ratio computation
+- Per-flare spectral extraction
+
+### Milestone 3 — Multi-Day Processing ✅
+- Automatic ZIP discovery
+- Automatic extraction
+- Batch processing
+- Master flare catalog generation
+
+## Dataset
+
+30 days of SoLEXS observations
+
+## Results
+
+85 solar flares detected
+
+## Main Entry Point
+
+python run_pipeline.py
