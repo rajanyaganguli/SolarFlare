@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+outputs/daily/
+outputs/logs/
+# Data (very large)
+data/raw_data/
+data/extracted/
+
+# Generated outputs
+outputs/daily/
+
+# FITS and archives
+*.fits
+*.fits.gz
+*.lc
+*.lc.gz
+*.gti
+*.gti.gz
+*.pi
+*.pi.gz
+*.zip
+
+# Virtual environments
+venv/
+.venv/
+env/

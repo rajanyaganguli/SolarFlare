@@ -1,0 +1,763 @@
+{
+    "run_info": {
+        "generated_at": "2026-06-24T00:00:36.663382Z",
+        "total_days_attempted": 30,
+        "successful": 30,
+        "failed": 0,
+        "skipped": 0,
+        "no_data": 0,
+        "total_flares_detected": 85
+    },
+    "days": [
+        {
+            "date": "20260517",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 1
+            },
+            "duration_s": 1.52,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260517",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260517_v1.0\\AL1_SLX_L1_20260517_v1.0\\SDD2\\AL1_SOLEXS_20260517_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260517",
+                "observation_id": "N00_0000_000902",
+                "exposure_seconds": 14354.0,
+                "duty_cycle_percent": 16.613425925925927
+            }
+        },
+        {
+            "date": "20260518",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 1,
+                "Strong": 0
+            },
+            "duration_s": 2.27,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260518",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260518_v1.0\\AL1_SLX_L1_20260518_v1.0\\SDD2\\AL1_SOLEXS_20260518_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260518",
+                "observation_id": "N00_0000_000903",
+                "exposure_seconds": 80066.0,
+                "duty_cycle_percent": 92.66898148148148
+            }
+        },
+        {
+            "date": "20260519",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 8,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 5,
+                "Strong": 3
+            },
+            "duration_s": 2.38,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260519",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260519_v1.0\\AL1_SLX_L1_20260519_v1.0\\SDD2\\AL1_SOLEXS_20260519_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260519",
+                "observation_id": "N00_0000_000904",
+                "exposure_seconds": 86396.0,
+                "duty_cycle_percent": 99.99537037037037
+            }
+        },
+        {
+            "date": "20260520",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 0,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 0
+            },
+            "duration_s": 5.21,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260520",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260520_v1.0\\AL1_SLX_L1_20260520_v1.0\\SDD2\\AL1_SOLEXS_20260520_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260520",
+                "observation_id": "N00_0000_000905",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260521",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 3,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 3
+            },
+            "duration_s": 2.11,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260521",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260521_v1.0\\AL1_SLX_L1_20260521_v1.0\\SDD2\\AL1_SOLEXS_20260521_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260521",
+                "observation_id": "N00_0000_000906",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260523",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 10,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 3,
+                "Strong": 7
+            },
+            "duration_s": 4.19,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260523",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260523_v1.0\\AL1_SLX_L1_20260523_v1.0\\SDD2\\AL1_SOLEXS_20260523_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260523",
+                "observation_id": "N00_0000_000908",
+                "exposure_seconds": 86390.0,
+                "duty_cycle_percent": 99.98842592592592
+            }
+        },
+        {
+            "date": "20260524",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 1
+            },
+            "duration_s": 4.5,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260524",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260524_v1.0\\AL1_SLX_L1_20260524_v1.0\\SDD2\\AL1_SOLEXS_20260524_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260524",
+                "observation_id": "N00_0000_000909",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260525",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 2,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 2
+            },
+            "duration_s": 4.49,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260525",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260525_v1.0\\AL1_SLX_L1_20260525_v1.0\\SDD2\\AL1_SOLEXS_20260525_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260525",
+                "observation_id": "N00_0000_000910",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260527",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 3,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 1,
+                "Strong": 2
+            },
+            "duration_s": 2.6,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260527",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260527_v1.0\\AL1_SLX_L1_20260527_v1.0\\SDD2\\AL1_SOLEXS_20260527_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260527",
+                "observation_id": "N00_0000_000912",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260528",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 4,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 3,
+                "Strong": 1
+            },
+            "duration_s": 2.17,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260528",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260528_v1.0\\AL1_SLX_L1_20260528_v1.0\\SDD2\\AL1_SOLEXS_20260528_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260528",
+                "observation_id": "N00_0000_000913",
+                "exposure_seconds": 43203.0,
+                "duty_cycle_percent": 50.00347222222222
+            }
+        },
+        {
+            "date": "20260529",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 0,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 0
+            },
+            "duration_s": 1.84,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260529",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260529_v1.0\\AL1_SLX_L1_20260529_v1.0\\SDD2\\AL1_SOLEXS_20260529_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260529",
+                "observation_id": "N00_0000_000914",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260530",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 5,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 5
+            },
+            "duration_s": 4.51,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260530",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260530_v1.0\\AL1_SLX_L1_20260530_v1.0\\SDD2\\AL1_SOLEXS_20260530_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260530",
+                "observation_id": "N00_0000_000915",
+                "exposure_seconds": 86396.0,
+                "duty_cycle_percent": 99.99537037037037
+            }
+        },
+        {
+            "date": "20260531",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 1,
+                "Strong": 0
+            },
+            "duration_s": 2.31,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260531",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260531_v1.0\\AL1_SLX_L1_20260531_v1.0\\SDD2\\AL1_SOLEXS_20260531_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260531",
+                "observation_id": "N00_0000_000916",
+                "exposure_seconds": 43204.0,
+                "duty_cycle_percent": 50.004629629629626
+            }
+        },
+        {
+            "date": "20260601",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 2,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 2,
+                "Strong": 0
+            },
+            "duration_s": 4.73,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260601",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260601_v1.0\\AL1_SLX_L1_20260601_v1.0\\SDD2\\AL1_SOLEXS_20260601_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260601",
+                "observation_id": "N00_0000_000917",
+                "exposure_seconds": 86394.0,
+                "duty_cycle_percent": 99.99305555555556
+            }
+        },
+        {
+            "date": "20260602",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 13,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 13
+            },
+            "duration_s": 2.22,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260602",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260602_v1.0\\AL1_SLX_L1_20260602_v1.0\\SDD2\\AL1_SOLEXS_20260602_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260602",
+                "observation_id": "N00_0000_000918",
+                "exposure_seconds": 86398.0,
+                "duty_cycle_percent": 99.99768518518518
+            }
+        },
+        {
+            "date": "20260603",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 4,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 1,
+                "Strong": 3
+            },
+            "duration_s": 2.33,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260603",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260603_v1.0\\AL1_SLX_L1_20260603_v1.0\\SDD2\\AL1_SOLEXS_20260603_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260603",
+                "observation_id": "N00_0000_000919",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260605",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 1
+            },
+            "duration_s": 2.24,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260605",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260605_v1.0\\AL1_SLX_L1_20260605_v1.0\\SDD2\\AL1_SOLEXS_20260605_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260605",
+                "observation_id": "N00_0000_000921",
+                "exposure_seconds": 86391.0,
+                "duty_cycle_percent": 99.98958333333333
+            }
+        },
+        {
+            "date": "20260606",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 2,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 2
+            },
+            "duration_s": 2.74,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260606",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260606_v1.0\\AL1_SLX_L1_20260606_v1.0\\SDD2\\AL1_SOLEXS_20260606_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260606",
+                "observation_id": "N00_0000_000922",
+                "exposure_seconds": 86395.0,
+                "duty_cycle_percent": 99.99421296296296
+            }
+        },
+        {
+            "date": "20260607",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 1
+            },
+            "duration_s": 2.98,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260607",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260607_v1.0\\AL1_SLX_L1_20260607_v1.0\\SDD2\\AL1_SOLEXS_20260607_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260607",
+                "observation_id": "N00_0000_000923",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260608",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 3,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 3
+            },
+            "duration_s": 2.8,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260608",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260608_v1.0\\AL1_SLX_L1_20260608_v1.0\\SDD2\\AL1_SOLEXS_20260608_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260608",
+                "observation_id": "N00_0000_000924",
+                "exposure_seconds": 86395.0,
+                "duty_cycle_percent": 99.99421296296296
+            }
+        },
+        {
+            "date": "20260610",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 2,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 2
+            },
+            "duration_s": 3.87,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260610",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260610_v1.0\\AL1_SLX_L1_20260610_v1.0\\SDD2\\AL1_SOLEXS_20260610_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260610",
+                "observation_id": "N00_0000_000926",
+                "exposure_seconds": 86396.0,
+                "duty_cycle_percent": 99.99537037037037
+            }
+        },
+        {
+            "date": "20260611",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 1
+            },
+            "duration_s": 3.64,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260611",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260611_v1.0\\AL1_SLX_L1_20260611_v1.0\\SDD2\\AL1_SOLEXS_20260611_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260611",
+                "observation_id": "N00_0000_000927",
+                "exposure_seconds": 86396.0,
+                "duty_cycle_percent": 99.99537037037037
+            }
+        },
+        {
+            "date": "20260612",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 1,
+                "Strong": 0
+            },
+            "duration_s": 3.62,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260612",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260612_v1.0\\AL1_SLX_L1_20260612_v1.0\\SDD2\\AL1_SOLEXS_20260612_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260612",
+                "observation_id": "N00_0000_000928",
+                "exposure_seconds": 49828.0,
+                "duty_cycle_percent": 57.67129629629629
+            }
+        },
+        {
+            "date": "20260613",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 0,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 0
+            },
+            "duration_s": 4.67,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260613",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260613_v1.0\\AL1_SLX_L1_20260613_v1.0\\SDD2\\AL1_SOLEXS_20260613_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260613",
+                "observation_id": "N00_0000_000929",
+                "exposure_seconds": 86397.0,
+                "duty_cycle_percent": 99.99652777777777
+            }
+        },
+        {
+            "date": "20260614",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 3,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 2,
+                "Strong": 1
+            },
+            "duration_s": 4.98,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260614",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260614_v1.0\\AL1_SLX_L1_20260614_v1.0\\SDD2\\AL1_SOLEXS_20260614_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260614",
+                "observation_id": "N00_0000_000930",
+                "exposure_seconds": 86394.0,
+                "duty_cycle_percent": 99.99305555555556
+            }
+        },
+        {
+            "date": "20260615",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 8,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 5,
+                "Strong": 3
+            },
+            "duration_s": 3.95,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260615",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260615_v1.0\\AL1_SLX_L1_20260615_v1.0\\SDD2\\AL1_SOLEXS_20260615_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260615",
+                "observation_id": "N00_0000_000931",
+                "exposure_seconds": 86398.0,
+                "duty_cycle_percent": 99.99768518518518
+            }
+        },
+        {
+            "date": "20260616",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 2,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 2,
+                "Strong": 0
+            },
+            "duration_s": 3.56,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260616",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260616_v1.0\\AL1_SLX_L1_20260616_v1.0\\SDD2\\AL1_SOLEXS_20260616_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260616",
+                "observation_id": "N00_0000_000932",
+                "exposure_seconds": 86393.0,
+                "duty_cycle_percent": 99.99189814814815
+            }
+        },
+        {
+            "date": "20260617",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 0,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 0
+            },
+            "duration_s": 1.87,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260617",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260617_v1.0\\AL1_SLX_L1_20260617_v1.0\\SDD2\\AL1_SOLEXS_20260617_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260617",
+                "observation_id": "N00_0000_000933",
+                "exposure_seconds": 14440.0,
+                "duty_cycle_percent": 16.712962962962962
+            }
+        },
+        {
+            "date": "20260618",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 2,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 2
+            },
+            "duration_s": 2.45,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260618",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260618_v1.0\\AL1_SLX_L1_20260618_v1.0\\SDD2\\AL1_SOLEXS_20260618_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260618",
+                "observation_id": "N00_0000_000934",
+                "exposure_seconds": 78558.0,
+                "duty_cycle_percent": 90.92361111111111
+            }
+        },
+        {
+            "date": "20260619",
+            "detector": "SDD2",
+            "status": "success",
+            "n_flares": 1,
+            "classifications": {
+                "Weak": 0,
+                "Moderate": 0,
+                "Strong": 1
+            },
+            "duration_s": 2.13,
+            "output_dir": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\outputs\\daily\\20260619",
+            "pi_path": "C:\\Users\\Rajanya\\Desktop\\SolarFlare\\data\\extracted\\AL1_SLX_L1_20260619_v1.0\\AL1_SLX_L1_20260619_v1.0\\SDD2\\AL1_SOLEXS_20260619_SDD2_L1.pi.gz",
+            "error": null,
+            "skipped_reason": null,
+            "observation_meta": {
+                "mission": "ADITYA-L1",
+                "telescope": "AL1",
+                "instrument": "SoLEXS",
+                "observation_date": "20260619",
+                "observation_id": "N00_0000_000935",
+                "exposure_seconds": 86395.0,
+                "duty_cycle_percent": 99.99421296296296
+            }
+        }
+    ]
+}
